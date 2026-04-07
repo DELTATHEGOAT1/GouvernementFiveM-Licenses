@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gouvernement FiveM Manager — Base de Licences</title>
+<style>
+  :root {
+    --bg:      #0d0f14;
+    --panel:   #13161e;
+    --card:    #1a1e2a;
+    --border:  #252a38;
+    --accent:  #3b82f6;
+    --accent2: #6366f1;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger:  #ef4444;
+    --text:    #f1f5f9;
+    --sub:     #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: #080a0f;
+    border-bottom: 3px solid var(--accent);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    gap: 16px;
+  }
+  .header-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .header-logo .icon { font-size: 32px; }
+  .header-logo h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.2;
+  }
+  .header-logo span {
+    font-size: 12px;
+    color: var(--sub);
+    display: block;
+  }
+  .badge-live {
+    background: #052e16;
+    color: var(--success);
+    border: 1px solid var(--success);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: .6; }
+  }
+
+  /* ── MAIN ── */
+  main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 24px;
+  }
+
+  /* ── STATS ── */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .stat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+  }
+  .stat-card .number {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .stat-card .label {
+    font-size: 12px;
+    color: var(--sub);
+    margin-top: 6px;
+  }
+
+  /* ── TABLE SECTION ── */
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  .section-header {
+    padding: 20px 24px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .section-header h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .search-box {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 14px;
+    color: var(--text);
+    font-size: 13px;
+    width: 260px;
+    outline: none;
+    transition: border-color .2s;
+  }
+  .search-box:focus { border-color: var(--accent); }
+
+  /* ── TABLE ── */
+  .table-wrap { overflow-x: auto; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  thead th {
+    background: var(--panel);
+    padding: 12px 16px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--sub);
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    border-bottom: 1px solid var(--border);
+  }
+  tbody tr {
+    border-bottom: 1px solid var(--border);
+    transition: background .15s;
+  }
+  tbody tr:last-child { border-bottom: none; }
+  tbody tr:hover { background: rgba(59,130,246,.06); }
+  td {
+    padding: 14px 16px;
+    font-size: 13px;
+    color: var(--text);
+  }
+  .key-cell {
+    font-family: 'Consolas', monospace;
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: .04em;
+  }
+
+  /* ── BADGES ── */
+  .badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .badge-active   { background:#052e16; color:#10b981; }
+  .badge-revoked  { background:#2d0000; color:#ef4444; }
+  .badge-expired  { background:#2d1500; color:#f59e0b; }
+  .badge-pending  { background:#1e1b4b; color:#6366f1; }
+  .badge-lifetime { background:#1e3a5f; color:#93c5fd; }
+  .badge-standard { background:#1e293b; color:#94a3b8; }
+
+  /* ── LOADER ── */
+  .loader {
+    text-align: center;
+    padding: 60px;
+    color: var(--sub);
+  }
+  .spinner {
+    width: 40px; height: 40px;
+    border: 3px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin .8s linear infinite;
+    margin: 0 auto 16px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ── EMPTY / ERROR ── */
+  .empty { text-align: center; padding: 40px; color: var(--sub); font-size: 14px; }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    color: var(--sub);
+    margin-top: 40px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+
+  /* ── REFRESH BTN ── */
+  .btn {
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .2s;
+  }
+  .btn:hover { opacity: .85; }
+
+  /* ── LAST UPDATED ── */
+  .meta-bar {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-size: 13px;
+    color: var(--sub);
+    flex-wrap: wrap;
+  }
+  .meta-bar span { color: var(--text); }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="header-logo">
+      <div class="icon">🏛️</div>
+      <div>
+        <h1>Gouvernement FiveM Manager</h1>
+        <span>Base de données des licences — DELTATHEGOAT1</span>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <span class="badge-live">● LIVE</span>
+      <button class="btn" onclick="loadLicenses()">🔄 Actualiser</button>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main>
+
+  <!-- META BAR -->
+  <div class="meta-bar" id="metaBar">
+    <span>⏳ Chargement des données depuis GitHub…</span>
+  </div>
+
+  <!-- STATS -->
+  <div class="stats-grid" id="statsGrid">
+    <div class="stat-card"><div class="number" style="color:var(--accent)">—</div><div class="label">Total licences</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--success)">—</div><div class="label">Actives</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--danger)">—</div><div class="label">Révoquées</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--warning)">—</div><div class="label">Expirées</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--accent2)">—</div><div class="label">Activées</div></div>
+  </div>
+
+  <!-- TABLE -->
+  <div class="section">
+    <div class="section-header">
+      <h2>📋 Liste des licences</h2>
+      <input class="search-box" type="text" placeholder="🔍  Rechercher clé, owner…" id="searchInput" oninput="filterTable()">
+    </div>
+    <div class="table-wrap">
+      <div class="loader" id="loader">
+        <div class="spinner"></div>
+        Connexion à l'API GitHub…
+      </div>
+      <table id="licTable" style="display:none;">
+        <thead>
+          <tr>
+            <th>Clé de licence</th>
+            <th>Propriétaire</th>
+            <th>Statut</th>
+            <th>Tier</th>
+            <th>Expiration</th>
+            <th>ID Machine</th>
+            <th>Activée le</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+      <div class="empty" id="emptyMsg" style="display:none;">Aucun résultat trouvé.</div>
+    </div>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <p>
+    Gouvernement FiveM Manager v2.0 — 
+    <a href="https://github.com/DELTATHEGOAT1" target="_blank">DELTATHEGOAT1</a> — 
+    Données hébergées sur GitHub · 
+    <a href="https://github.com/DELTATHEGOAT1/GouvernementFiveM-Licenses" target="_blank">Voir le repo</a>
+  </p>
+</footer>
+
+<script>
+// ── CONFIGURATION ──────────────────────────────────────────────
+const GITHUB_OWNER = "DELTATHEGOAT1";
+const GITHUB_REPO  = "GouvernementFiveM-Licenses";
+const GITHUB_FILE  = "licenses.json";
+// NOTE : Pour afficher publiquement, le repo DOIT être public.
+// On utilise l'API raw publique (pas besoin de token pour repo public).
+const RAW_URL = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/main/${GITHUB_FILE}`;
+
+let allLicenses = [];
+
+// ── CHARGEMENT ─────────────────────────────────────────────────
+async function loadLicenses() {
+  document.getElementById("loader").style.display = "block";
+  document.getElementById("licTable").style.display = "none";
+  document.getElementById("emptyMsg").style.display = "none";
+
+  try {
+    const res = await fetch(RAW_URL + "?t=" + Date.now());
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+
+    allLicenses = Object.entries(data.licenses || {});
+    renderStats(data);
+    renderTable(allLicenses);
+    renderMeta(data);
+  } catch (err) {
+    document.getElementById("loader").innerHTML =
+      `<div style="color:var(--danger)">❌ Erreur de chargement : ${err.message}<br><small>Vérifiez que le repo GitHub est public.</small></div>`;
+  }
+}
+
+// ── STATS ──────────────────────────────────────────────────────
+function renderStats(data) {
+  const entries = Object.values(data.licenses || {});
+  const total    = entries.length;
+  const active   = entries.filter(e => e.status === "active").length;
+  const revoked  = entries.filter(e => e.status === "revoked").length;
+  const expired  = entries.filter(e => e.status === "expired").length;
+  const activated= entries.filter(e => e.machine_id).length;
+
+  const grid = document.getElementById("statsGrid");
+  grid.innerHTML = `
+    <div class="stat-card"><div class="number" style="color:var(--accent)">${total}</div><div class="label">Total licences</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--success)">${active}</div><div class="label">Actives</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--danger)">${revoked}</div><div class="label">Révoquées</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--warning)">${expired}</div><div class="label">Expirées</div></div>
+    <div class="stat-card"><div class="number" style="color:var(--accent2)">${activated}</div><div class="label">Activées</div></div>
+  `;
+}
+
+// ── TABLE ──────────────────────────────────────────────────────
+function renderTable(entries) {
+  document.getElementById("loader").style.display = "none";
+  const tbody = document.getElementById("tableBody");
+  tbody.innerHTML = "";
+
+  if (!entries.length) {
+    document.getElementById("emptyMsg").style.display = "block";
+    return;
+  }
+
+  document.getElementById("licTable").style.display = "table";
+  entries.forEach(([key, e]) => {
+    const statusBadge = {
+      active:  '<span class="badge badge-active">✅ Actif</span>',
+      revoked: '<span class="badge badge-revoked">⛔ Révoqué</span>',
+      expired: '<span class="badge badge-expired">⏰ Expiré</span>',
+      pending: '<span class="badge badge-pending">⏳ Pending</span>',
+    }[e.status] || `<span class="badge">${e.status}</span>`;
+
+    const tierBadge = e.tier === "lifetime"
+      ? '<span class="badge badge-lifetime">♾ Lifetime</span>'
+      : '<span class="badge badge-standard">Standard</span>';
+
+    const machineId = e.machine_id
+      ? `<code style="font-size:10px;color:var(--sub)">${e.machine_id}</code>`
+      : '<span style="color:var(--border)">—</span>';
+
+    const activatedAt = e.activated_at
+      ? `<span style="font-size:11px">${e.activated_at.slice(0,10)}</span>`
+      : '<span style="color:var(--border)">—</span>';
+
+    const expiry = e.expires_at
+      ? `<span style="font-size:11px">${e.expires_at}</span>`
+      : '<span style="color:var(--sub)">∞ Jamais</span>';
+
+    const tr = document.createElement("tr");
+    tr.setAttribute("data-search", `${key} ${e.owner} ${e.status} ${e.notes || ""}`.toLowerCase());
+    tr.innerHTML = `
+      <td class="key-cell">${key}</td>
+      <td><strong>${e.owner || "—"}</strong></td>
+      <td>${statusBadge}</td>
+      <td>${tierBadge}</td>
+      <td>${expiry}</td>
+      <td>${machineId}</td>
+      <td>${activatedAt}</td>
+      <td style="font-size:11px;color:var(--sub);max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="${e.notes || ''}">${e.notes || "—"}</td>
+    `;
+    tbody.appendChild(tr);
+  });
+}
+
+// ── MÉTA ────────────────────────────────────────────────────────
+function renderMeta(data) {
+  const meta = data._meta || {};
+  const now  = new Date().toLocaleString("fr-FR");
+  document.getElementById("metaBar").innerHTML = `
+    <span>Produit : <span>${meta.product || "—"}</span></span>
+    &nbsp;·&nbsp;
+    <span>Version : <span>${meta.version || "—"}</span></span>
+    &nbsp;·&nbsp;
+    <span>Repo : <a href="https://github.com/${GITHUB_OWNER}/${GITHUB_REPO}" target="_blank" style="color:var(--accent)">${GITHUB_OWNER}/${GITHUB_REPO}</a></span>
+    &nbsp;·&nbsp;
+    <span>Actualisé : <span>${now}</span></span>
+  `;
+}
+
+// ── FILTRAGE ────────────────────────────────────────────────────
+function filterTable() {
+  const q = document.getElementById("searchInput").value.toLowerCase();
+  const rows = document.querySelectorAll("#tableBody tr");
+  let visible = 0;
+  rows.forEach(r => {
+    const match = r.getAttribute("data-search").includes(q);
+    r.style.display = match ? "" : "none";
+    if (match) visible++;
+  });
+  document.getElementById("emptyMsg").style.display = visible === 0 ? "block" : "none";
+}
+
+// ── AUTO-LOAD ───────────────────────────────────────────────────
+loadLicenses();
+// Auto-refresh toutes les 60 secondes
+setInterval(loadLicenses, 60000);
+</script>
+</body>
+</html>
