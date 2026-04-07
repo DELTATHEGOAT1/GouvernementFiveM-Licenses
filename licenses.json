@@ -1,63 +1,504 @@
 {
   "licenses": {
-    "DELTA-KEYS-LIFE-0001": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0002": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0003": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0004": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0005": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0006": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0007": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0008": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0009": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0010": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0011": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0012": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0013": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0014": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0015": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0016": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0017": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0018": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0019": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0020": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0021": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0022": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0023": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0024": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0025": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0026": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0027": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0028": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0029": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0030": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0031": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0032": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0033": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0034": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0035": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0036": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0037": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0038": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0039": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0040": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0041": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0042": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0043": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0044": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0045": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-
-    "DELTA-KEYS-LIFE-0046": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0047": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0048": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0049": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" },
-    "DELTA-KEYS-LIFE-0050": { "owner": null, "status": "active", "expires_at": null, "machine_id": null, "activated_at": null, "activated_by": null, "tier": "lifetime", "notes": "" }
+    "DELTA-KEYS-LIFE-0001": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0002": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0003": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0004": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0005": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": "DC84276C1A5E17A7",
+      "activated_at": "2026-04-07 07:41:59",
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0006": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0007": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0008": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0009": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0010": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0011": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0012": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0013": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0014": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0015": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0016": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0017": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0018": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0019": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0020": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0021": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0022": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0023": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0024": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0025": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0026": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0027": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0028": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0029": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0030": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0031": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0032": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0033": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0034": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0035": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0036": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0037": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0038": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0039": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0040": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0041": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0042": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0043": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0044": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0045": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0046": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0047": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0048": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0049": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    },
+    "DELTA-KEYS-LIFE-0050": {
+      "owner": null,
+      "status": "active",
+      "expires_at": null,
+      "machine_id": null,
+      "activated_at": null,
+      "activated_by": null,
+      "tier": "lifetime",
+      "notes": ""
+    }
   }
 }
